@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Walnut Checkers</title>
+<meta name="theme-color" content="#2A140A">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Walnut Checkers">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Градиенты для золотых значков (общие для всех SVG) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="28">
+      <stop offset="0" stop-color="#F7D78B"/><stop offset="0.5" stop-color="#F5E6C4"/><stop offset="1" stop-color="#D9A441"/>
+    </linearGradient>
+    <linearGradient id="goldDiag" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="34" y2="34">
+      <stop offset="0" stop-color="#F7D78B"/><stop offset="0.5" stop-color="#D9A441"/><stop offset="1" stop-color="#7D581B"/>
+    </linearGradient>
+    <linearGradient id="goldX" gradientUnits="userSpaceOnUse" x1="11" y1="11" x2="23" y2="23">
+      <stop offset="0" stop-color="#F7D78B"/><stop offset="1" stop-color="#D9A441"/>
+    </linearGradient>
+    <linearGradient id="medal" gradientUnits="userSpaceOnUse" x1="0" y1="2" x2="0" y2="32">
+      <stop offset="0" stop-color="#4A2814"/><stop offset="1" stop-color="#241006"/>
+    </linearGradient>
+  </defs>
+</svg>
+<div id="bg"></div>
+<div id="app"></div>
+<div id="layer"></div>
+<script src="i18n.js"></script>
+<script src="engine.js"></script>
+<script src="draw.js"></script>
+<script src="ui.js"></script>
+<script src="game.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
